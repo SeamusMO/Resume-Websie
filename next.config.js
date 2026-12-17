@@ -3,7 +3,7 @@
 // https://github.com/vercel/next.js/blob/master/packages/next/next-server/server/config.ts
 const nextConfig = {
   output: 'export',
-  basePath: process.env.NODE_ENV === 'production' ? '/portfolioWebsite' : '',
+  basePath: process.env.NODE_ENV === 'production' ? '/Resume-Website' : '',
   webpack: config => {
     const oneOfRule = config.module.rules.find(rule => rule.oneOf);
 
